@@ -11,6 +11,11 @@ These days I'm digging into AI agents and thinking about what the next generatio
 ## Recent Activity
 
 <!--START_SECTION:activity-->
+1. 🗣 Commented on [#9593](https://github.com/bytedance/deer-flow/pull/9593#issuecomment-7964932864) in [bytedance/deer-flow](https://github.com/bytedance/deer-flow)
+2. 🗣 Commented on [#9593](https://github.com/bytedance/deer-flow/pull/9593#issuecomment-7933987346) in [bytedance/deer-flow](https://github.com/bytedance/deer-flow)
+3. 💪 Opened PR [#9593](https://github.com/bytedance/deer-flow/pull/9593) in [bytedance/deer-flow](https://github.com/bytedance/deer-flow)
+4. ℹ️ Labeled PR [#70](https://github.com/z1-0/ah.sh/pull/70) in [z1-0/ah.sh](https://github.com/z1-0/ah.sh)
+5. 💪 Opened PR [#70](https://github.com/z1-0/ah.sh/pull/70) in [z1-0/ah.sh](https://github.com/z1-0/ah.sh)
 <!--END_SECTION:activity-->
 
 ## Recent Merged PRs
