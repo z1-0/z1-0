@@ -1,0 +1,56 @@
+name: Update recent merged PRs
+
+on:
+  schedule:
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+
+concurrency:
+  group: update-profile-readme
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/github-script@v9
+        with:
+          script: |
+            const fs = require('fs')
+            const owner = context.repo.owner
+            const { data } = await github.rest.search.issuesAndPullRequests({
+              q: `author:${owner} type:pr is:merged -user:${owner}`,
+              sort: 'updated',
+              order: 'desc',
+              per_page: 10,
+            })
+
+            const lines = data.items.map((pr, index) => {
+              const repo = pr.repository_url.replace('https://api.github.com/repos/', '')
+              const chars = Array.from(pr.title)
+              let title = chars.length > 80 ? chars.slice(0, 79).join('').trimEnd() + '…' : pr.title
+              title = title.replace(/\[/g, '\\[').replace(/\]/g, '\\]')
+              return `${index + 1}. ${repo}#${pr.number} ${title}`
+            })
+
+            const readme = fs.readFileSync('README.md', 'utf8')
+            const pattern = /(<!--START_SECTION:merged-prs-->)[\s\S]*?(<!--END_SECTION:merged-prs-->)/
+            if (!pattern.test(readme)) {
+              throw new Error('Merged PR markers not found in README.md')
+            }
+            const updated = readme.replace(
+              pattern,
+              (_, start, end) => `${start}\n${lines.join('\n')}\n${end}`,
+            )
+            if (updated !== readme) {
+              fs.writeFileSync('README.md', updated)
+            }
+      - uses: stefanzweifel/git-auto-commit-action@v7
+        with:
+          commit_message: "\u200B"
+          file_pattern: README.md
