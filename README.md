@@ -11,11 +11,11 @@ These days I'm digging into AI agents and thinking about what the next generatio
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#5368](https://github.com/headroomlabs-ai/headroom/pull/5368#issuecomment-8035555763) in [headroomlabs-ai/headroom](https://github.com/headroomlabs-ai/headroom)
-2. 🗣 Commented on [#9593](https://github.com/bytedance/deer-flow/pull/9593#issuecomment-7964932864) in [bytedance/deer-flow](https://github.com/bytedance/deer-flow)
-3. 🗣 Commented on [#9593](https://github.com/bytedance/deer-flow/pull/9593#issuecomment-7933987346) in [bytedance/deer-flow](https://github.com/bytedance/deer-flow)
-4. 💪 Opened PR [#9593](https://github.com/bytedance/deer-flow/pull/9593) in [bytedance/deer-flow](https://github.com/bytedance/deer-flow)
-5. ℹ️ Labeled PR [#70](https://github.com/z1-0/ah.sh/pull/70) in [z1-0/ah.sh](https://github.com/z1-0/ah.sh)
+1. 🎉 Merged PR [#74](https://github.com/z1-0/ah.sh/pull/74) in [z1-0/ah.sh](https://github.com/z1-0/ah.sh)
+2. 🎉 Merged PR [#73](https://github.com/z1-0/ah.sh/pull/73) in [z1-0/ah.sh](https://github.com/z1-0/ah.sh)
+3. 🚀 Published release [Runner Requeue v1](https://github.com/z1-0/runner-requeue-action/releases/tag/v1) in [z1-0/runner-requeue-action](https://github.com/z1-0/runner-requeue-action)
+4. 💪 Opened PR [#74](https://github.com/z1-0/ah.sh/pull/74) in [z1-0/ah.sh](https://github.com/z1-0/ah.sh)
+5. 💪 Opened PR [#73](https://github.com/z1-0/ah.sh/pull/73) in [z1-0/ah.sh](https://github.com/z1-0/ah.sh)
 <!--END_SECTION:activity-->
 
 ## Recent Merged PRs
