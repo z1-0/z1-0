@@ -11,11 +11,11 @@ These days I'm digging into AI agents and thinking about what the next generatio
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#74](https://github.com/z1-0/ah.sh/pull/74) in [z1-0/ah.sh](https://github.com/z1-0/ah.sh)
-2. 🎉 Merged PR [#73](https://github.com/z1-0/ah.sh/pull/73) in [z1-0/ah.sh](https://github.com/z1-0/ah.sh)
-3. 🚀 Published release [Runner Requeue v1](https://github.com/z1-0/runner-requeue-action/releases/tag/v1) in [z1-0/runner-requeue-action](https://github.com/z1-0/runner-requeue-action)
-4. 💪 Opened PR [#74](https://github.com/z1-0/ah.sh/pull/74) in [z1-0/ah.sh](https://github.com/z1-0/ah.sh)
-5. 💪 Opened PR [#73](https://github.com/z1-0/ah.sh/pull/73) in [z1-0/ah.sh](https://github.com/z1-0/ah.sh)
+1. 🎉 Merged PR [#24](https://github.com/z1-0/nix-bulkfetch-url/pull/24) in [z1-0/nix-bulkfetch-url](https://github.com/z1-0/nix-bulkfetch-url)
+2. ℹ️ Labeled PR [#24](https://github.com/z1-0/nix-bulkfetch-url/pull/24) in [z1-0/nix-bulkfetch-url](https://github.com/z1-0/nix-bulkfetch-url)
+3. 💪 Opened PR [#24](https://github.com/z1-0/nix-bulkfetch-url/pull/24) in [z1-0/nix-bulkfetch-url](https://github.com/z1-0/nix-bulkfetch-url)
+4. 💪 Opened PR [#1018](https://github.com/HarnessRouter/harnessrouter/pull/1018) in [HarnessRouter/harnessrouter](https://github.com/HarnessRouter/harnessrouter)
+5. 💪 Opened PR [#3303](https://github.com/akitaonrails/ai-memory/pull/3303) in [akitaonrails/ai-memory](https://github.com/akitaonrails/ai-memory)
 <!--END_SECTION:activity-->
 
 ## Recent Merged PRs
