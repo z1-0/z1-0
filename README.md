@@ -13,11 +13,6 @@ These days I'm digging into AI agents and thinking about what the next generatio
 
 </details>
 
-## Contact
-
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ox7a696f6e@outlook.com)
-[![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/ox7a696f6e)
-
 ## Recent Activity
 
 <!--START_SECTION:activity-->
@@ -33,16 +28,16 @@ These days I'm digging into AI agents and thinking about what the next generatio
 ## Recent Merged PRs
 
 <!--START_SECTION:merged-prs-->
-1. thedotmack/claude-mem#7485 fix(integrations): cut validation issue fields on a code point boundary
-2. vshulcz/deja-vu#6808 fix(sources/kiro): normalize env paths and enforce store boundaries
-3. duxlabs-dev/dux-shell#3122 fix(launcher): DankLauncherV2 was missing id and genericName search
-4. octos-org/octos#766 feat: Add Nix Support
-5. octos-org/octos#1018 docs: add Nix usage guide (en/zh)
-6. octos-org/octos#825 docs: remove redundant browser feature from zh installation guide
-7. NixOS/nixpkgs#500091 nixos/dms-greeter: skip invalid customThemeFile in preStart
-8. duxlabs-dev/dux-shell#1997 fix(nix/greeter): skip invalid customThemeFile in preStart
-9. NixOS/nixpkgs#487733 dms-greeter: inherit package defaults from dms-shell
-10. 0xc000022070/zen-browser-flake#132 feat(hm-module): pins declaration
+1. HarnessRouter/harnessrouter#1018 fix(gateway): refuse non-finite render durations at the can_serve gate
+2. thedotmack/claude-mem#7485 fix(integrations): cut validation issue fields on a code point boundary
+3. vshulcz/deja-vu#6808 fix(sources/kiro): normalize env paths and enforce store boundaries
+4. duxlabs-dev/dux-shell#3122 fix(launcher): DankLauncherV2 was missing id and genericName search
+5. octos-org/octos#766 feat: Add Nix Support
+6. octos-org/octos#1018 docs: add Nix usage guide (en/zh)
+7. octos-org/octos#825 docs: remove redundant browser feature from zh installation guide
+8. NixOS/nixpkgs#500091 nixos/dms-greeter: skip invalid customThemeFile in preStart
+9. duxlabs-dev/dux-shell#1997 fix(nix/greeter): skip invalid customThemeFile in preStart
+10. NixOS/nixpkgs#487733 dms-greeter: inherit package defaults from dms-shell
 
 [View all…](https://github.com/search?q=author%3Az1-0+type%3Apr+is%3Amerged+-user%3Az1-0&type=pullrequests)
 <!--END_SECTION:merged-prs-->
