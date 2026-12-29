@@ -1,7 +1,9 @@
-Hi, I'm Zion.
+👋 Hi, I'm Zion.
 
 <details>
-<summary>About me</summary>
+<summary><b>About me</b></summary>
+
+<br>
 
 I got into computers early on, helping out at my dad's PC repair shop. I started coding in middle school with Pascal for informatics competitions, and I've been at it ever since, about 20 years now.
 
@@ -28,6 +30,7 @@ These days I'm digging into AI agents and thinking about what the next generatio
 ## Recent Merged PRs
 
 <!--START_SECTION:merged-prs-->
+
 1. HarnessRouter/harnessrouter#1018 fix(gateway): refuse non-finite render durations at the can_serve gate
 2. thedotmack/claude-mem#7485 fix(integrations): cut validation issue fields on a code point boundary
 3. vshulcz/deja-vu#6808 fix(sources/kiro): normalize env paths and enforce store boundaries
@@ -39,5 +42,5 @@ These days I'm digging into AI agents and thinking about what the next generatio
 9. duxlabs-dev/dux-shell#1997 fix(nix/greeter): skip invalid customThemeFile in preStart
 10. NixOS/nixpkgs#487733 dms-greeter: inherit package defaults from dms-shell
 
-[View all…](https://github.com/search?q=author%3Az1-0+type%3Apr+is%3Amerged+-user%3Az1-0&type=pullrequests)
+**[More merged contributions ↗](https://github.com/pulls/search?q=is%3Apr+is%3Amerged+author%3Az1-0+-user%3Az1-0+sort%3Aupdated-asc)**
 <!--END_SECTION:merged-prs-->
