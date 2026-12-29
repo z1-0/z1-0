@@ -42,5 +42,5 @@ These days I'm digging into AI agents and thinking about what the next generatio
 9. duxlabs-dev/dux-shell#1997 fix(nix/greeter): skip invalid customThemeFile in preStart
 10. NixOS/nixpkgs#487733 dms-greeter: inherit package defaults from dms-shell
 
-**[More merged contributions ↗](https://github.com/pulls/search?q=is%3Apr+is%3Amerged+author%3Az1-0+-user%3Az1-0+sort%3Aupdated-asc)**
+**[More merged contributions ↗](https://github.com/pulls/search?q=is%3Apr+is%3Amerged+author%3Az1-0+-user%3Az1-0+sort%3Aupdated-desc)**
 <!--END_SECTION:merged-prs-->

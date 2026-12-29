@@ -37,7 +37,7 @@ jobs:
               title = title.replace(/\[/g, '\\[').replace(/\]/g, '\\]')
               return `${index + 1}. ${repo}#${pr.number} ${title}`
             })
-            lines.push('', `**[More merged contributions ↗](https://github.com/pulls/search?q=is%3Apr+is%3Amerged+author%3Az1-0+-user%3Az1-0+sort%3Aupdated-asc)**`)
+            lines.push('', `**[More merged contributions ↗](https://github.com/pulls/search?q=is%3Apr+is%3Amerged+author%3A${owner}+-user%3A${owner}+sort%3Aupdated-desc)**`)
 
             const readme = fs.readFileSync('README.md', 'utf8')
             const pattern = /(<!--START_SECTION:merged-prs-->)[\s\S]*?(<!--END_SECTION:merged-prs-->)/
