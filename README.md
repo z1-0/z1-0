@@ -19,11 +19,11 @@ These days I'm digging into AI agents and thinking about what the next generatio
 
 <!--START_SECTION:activity-->
 
-1. 🎉 Merged PR [#24](https://github.com/z1-0/nix-bulkfetch-url/pull/24) in [z1-0/nix-bulkfetch-url](https://github.com/z1-0/nix-bulkfetch-url)
-2. ℹ️ Labeled PR [#24](https://github.com/z1-0/nix-bulkfetch-url/pull/24) in [z1-0/nix-bulkfetch-url](https://github.com/z1-0/nix-bulkfetch-url)
-3. 💪 Opened PR [#24](https://github.com/z1-0/nix-bulkfetch-url/pull/24) in [z1-0/nix-bulkfetch-url](https://github.com/z1-0/nix-bulkfetch-url)
-4. 💪 Opened PR [#1018](https://github.com/HarnessRouter/harnessrouter/pull/1018) in [HarnessRouter/harnessrouter](https://github.com/HarnessRouter/harnessrouter)
-5. 💪 Opened PR [#3303](https://github.com/akitaonrails/ai-memory/pull/3303) in [akitaonrails/ai-memory](https://github.com/akitaonrails/ai-memory)
+1. 💪 Opened PR [#721](https://github.com/algorithmicsuperintelligence/openevolve/pull/721) in [algorithmicsuperintelligence/openevolve](https://github.com/algorithmicsuperintelligence/openevolve)
+2. 🎉 Merged PR [#24](https://github.com/z1-0/nix-bulkfetch-url/pull/24) in [z1-0/nix-bulkfetch-url](https://github.com/z1-0/nix-bulkfetch-url)
+3. ℹ️ Labeled PR [#24](https://github.com/z1-0/nix-bulkfetch-url/pull/24) in [z1-0/nix-bulkfetch-url](https://github.com/z1-0/nix-bulkfetch-url)
+4. 💪 Opened PR [#24](https://github.com/z1-0/nix-bulkfetch-url/pull/24) in [z1-0/nix-bulkfetch-url](https://github.com/z1-0/nix-bulkfetch-url)
+5. 💪 Opened PR [#1018](https://github.com/HarnessRouter/harnessrouter/pull/1018) in [HarnessRouter/harnessrouter](https://github.com/HarnessRouter/harnessrouter)
 
 <!--END_SECTION:activity-->
 
