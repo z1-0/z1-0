@@ -30,16 +30,16 @@ These days I'm digging into AI agents and thinking about what the next generatio
 ## Recent Merged PRs
 
 <!--START_SECTION:merged-prs-->
-1. HarnessRouter/harnessrouter#1018 fix(gateway): refuse non-finite render durations at the can_serve gate
-2. thedotmack/claude-mem#7485 fix(integrations): cut validation issue fields on a code point boundary
-3. vshulcz/deja-vu#6808 fix(sources/kiro): normalize env paths and enforce store boundaries
-4. duxlabs-dev/dux-shell#3122 fix(launcher): DankLauncherV2 was missing id and genericName search
-5. octos-org/octos#766 feat: Add Nix Support
-6. octos-org/octos#1018 docs: add Nix usage guide (en/zh)
-7. octos-org/octos#825 docs: remove redundant browser feature from zh installation guide
-8. NixOS/nixpkgs#500091 nixos/dms-greeter: skip invalid customThemeFile in preStart
-9. duxlabs-dev/dux-shell#1997 fix(nix/greeter): skip invalid customThemeFile in preStart
-10. NixOS/nixpkgs#487733 dms-greeter: inherit package defaults from dms-shell
+1. algorithmicsuperintelligence/openevolve#721 fix(diff): handle CRLF line endings in diff application and evolve blocks
+2. HarnessRouter/harnessrouter#1018 fix(gateway): refuse non-finite render durations at the can_serve gate
+3. thedotmack/claude-mem#7485 fix(integrations): cut validation issue fields on a code point boundary
+4. vshulcz/deja-vu#6808 fix(sources/kiro): normalize env paths and enforce store boundaries
+5. duxlabs-dev/dux-shell#3122 fix(launcher): DankLauncherV2 was missing id and genericName search
+6. octos-org/octos#766 feat: Add Nix Support
+7. octos-org/octos#1018 docs: add Nix usage guide (en/zh)
+8. octos-org/octos#825 docs: remove redundant browser feature from zh installation guide
+9. NixOS/nixpkgs#500091 nixos/dms-greeter: skip invalid customThemeFile in preStart
+10. duxlabs-dev/dux-shell#1997 fix(nix/greeter): skip invalid customThemeFile in preStart
 
 **[More merged contributions ↗](https://github.com/pulls/search?q=is%3Apr+is%3Amerged+author%3Az1-0+-user%3Az1-0+sort%3Aupdated-desc)**
 <!--END_SECTION:merged-prs-->
