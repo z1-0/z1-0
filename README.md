@@ -30,7 +30,6 @@ These days I'm digging into AI agents and thinking about what the next generatio
 ## Recent Merged PRs
 
 <!--START_SECTION:merged-prs-->
-
 1. HarnessRouter/harnessrouter#1018 fix(gateway): refuse non-finite render durations at the can_serve gate
 2. thedotmack/claude-mem#7485 fix(integrations): cut validation issue fields on a code point boundary
 3. vshulcz/deja-vu#6808 fix(sources/kiro): normalize env paths and enforce store boundaries
