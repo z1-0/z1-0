@@ -30,16 +30,16 @@ These days I'm digging into AI agents and thinking about what the next generatio
 ## Recent Merged PRs
 
 <!--START_SECTION:merged-prs-->
-1. thedotmack/claude-mem#8559 fix(imessage): read CLI config, state and contacts saved with a BOM
-2. algorithmicsuperintelligence/openevolve#721 fix(diff): handle CRLF line endings in diff application and evolve blocks
-3. HarnessRouter/harnessrouter#1018 fix(gateway): refuse non-finite render durations at the can_serve gate
-4. thedotmack/claude-mem#7485 fix(integrations): cut validation issue fields on a code point boundary
-5. vshulcz/deja-vu#6808 fix(sources/kiro): normalize env paths and enforce store boundaries
-6. duxlabs-dev/dux-shell#3122 fix(launcher): DankLauncherV2 was missing id and genericName search
-7. octos-org/octos#766 feat: Add Nix Support
-8. octos-org/octos#1018 docs: add Nix usage guide (en/zh)
-9. octos-org/octos#825 docs: remove redundant browser feature from zh installation guide
-10. NixOS/nixpkgs#500091 nixos/dms-greeter: skip invalid customThemeFile in preStart
+1. akitaonrails/ai-memory#3303 fix(store): preserve NEAR proximity when operands carry punctuation
+2. thedotmack/claude-mem#8559 fix(imessage): read CLI config, state and contacts saved with a BOM
+3. algorithmicsuperintelligence/openevolve#721 fix(diff): handle CRLF line endings in diff application and evolve blocks
+4. HarnessRouter/harnessrouter#1018 fix(gateway): refuse non-finite render durations at the can_serve gate
+5. thedotmack/claude-mem#7485 fix(integrations): cut validation issue fields on a code point boundary
+6. vshulcz/deja-vu#6808 fix(sources/kiro): normalize env paths and enforce store boundaries
+7. duxlabs-dev/dux-shell#3122 fix(launcher): DankLauncherV2 was missing id and genericName search
+8. octos-org/octos#766 feat: Add Nix Support
+9. octos-org/octos#1018 docs: add Nix usage guide (en/zh)
+10. octos-org/octos#825 docs: remove redundant browser feature from zh installation guide
 
 **[More merged contributions ↗](https://github.com/pulls/search?q=is%3Apr+is%3Amerged+author%3Az1-0+-user%3Az1-0+sort%3Aupdated-desc)**
 <!--END_SECTION:merged-prs-->
